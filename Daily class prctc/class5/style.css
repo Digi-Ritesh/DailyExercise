@@ -1,0 +1,71 @@
+/* selector */
+/* 1- Universal selector */
+*{
+  color: aquamarine;
+  background-color: black;
+}
+/* 2- Element selector */
+h1{
+  color: red;
+  background-color: rgb(36, 225, 70);
+}
+/* 3- ID selector */
+#para{
+color: darkorchid;
+background-color: coral;
+}
+/* 4- Class selector */ 
+.paraa{
+  color: cornflowerblue;
+  background-color: darkslategray;
+}
+/* 5- Descendent selector */
+ div ol li {  
+  color: cyan;
+   background-color: lightcoral; 
+  }
+  /* 6- Attribute selector  */
+input[type="text"]{
+ color: rgb(170, 52, 68);
+ background-color: rgb(38, 36, 177);
+ }
+ /* pseudo class */
+/* :hover */
+ #name{
+  color: black;
+  background-color: white;
+ }
+ #name:hover{
+  color: red;
+  background-color: yellow;
+ }
+ /* :active */
+#name:active{
+  color: rgb(12, 244, 55);
+  background-color: blue;
+ }
+ /* nth-of-type */
+ p3{
+  color: beige;
+  background-color: rgb(248, 8, 64);
+ }
+ p3:nth-of-type(2n){
+background-color: rgb(136, 233, 10);
+ }
+/* pseudo element */
+/* ::first-letter */
+h3::first-letter{
+  color: brown;
+}
+/* ::first-line */
+p::first-line{
+  color: lightcoral;
+  background-color:lavenderblush;
+}
+/* selection */
+p::selection{
+  background-color: brown;
+  color: white;
+}
+/* cascading is latest property */
+/* !important---- for fixing the property */

@@ -1,0 +1,346 @@
+:root {
+  /* for the css fix property and value */
+  --primary: black;
+  --secondary: white;
+  --accent: rgb(227, 173, 72);
+  --text: rgb(42, 42, 42);
+  --light-text: rgb(109, 109, 109);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  /* box-sizing  */
+  box-sizing: border-box
+}
+
+/* nav bar */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 32px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  background-color: rgba(245, 242, 242, 0.479);
+  backdrop-filter: blur(3px);
+
+  animation: slidedown 1s ease-in-out;
+}
+
+@keyframes slidedown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  color: var(--primary);
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  font-size: 15px;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--accent);
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* hero-slider */
+.slider-container {
+  position: relative;
+  height: 100vh;
+  margin-top: 0;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.slide-content {
+  max-width: 1400px;
+  width: 90%;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 5rem;
+  align-items: center;
+  animation: fadeInup 1s ease-in-out;
+
+}
+
+@keyframes fadeInup {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+
+}
+
+.slide-text h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: var(--primary);
+  animation: fadeInup 1s ease-in-out 0.2s both;
+
+}
+
+.slide-text p {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: var(--primary);
+  animation: fadeInup 1s ease-in-out 0.3s both;
+
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 20px 40px;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 15px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s;
+  animation: fadeInup 1s ease-in-out 0.4 both
+}
+
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: var(--accent);
+  transition: left 0.5s ease;
+  z-index: -1;
+}
+
+.cta-button:hover::before {
+  left: 0;
+}
+
+.cta-button:hover {
+  transform: translateY(-3px);
+}
+
+.slide-image {
+  position: relative;
+  height: 600px;
+  animation: fadeinRight 1s ease-in-out 0.4s both;
+}
+
+@keyframes fadeinRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+.image-wrapper {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, red 0%, pink, 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.slide:nth-child(2).image-wrapper{
+  background-color: linear-gradient(135deg, rgb(81,255,0) 0%,rgb(192,201,0) 100%);
+}
+
+.slide:nth-child(3).image-wrapper{
+  background-color: linear-gradient(135deg, rgb(255,0,255) 0%, rgb(192,201,0) 100%);
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(0, 0, 0, 0.238);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Playfair Display", serif;
+  font-size: 60px;
+  color: grey;
+  font-weight: 900;
+
+}
+
+/* slider controls */
+.slider-controls {
+  position: absolute;
+  bottom: 10%;
+  right: 7%;
+  display: flex;
+  gap: 15px;
+  z-index: 1;
+}
+
+.control-btn {
+  width: 60px;
+  height: 60px;
+  border: 2px solid var(--primary);
+  background-color: var(--secondary);
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+  color: var(--primary);
+}
+
+.control-btn:hover {
+  background-color: var(--primary);
+  color: var(--secondary);
+  transform: scale(1.1);
+}
+
+.slider-indicators {
+  position: absolute;
+  bottom: 10%;
+  left: 7%;
+display: flex;
+gap: 1rem;
+z-index: 5;
+}
+
+.indicator{
+  width: 50px;
+  height: 30px;
+  background-color: rgba(31, 31, 31, 0.41);
+  cursor: pointer;
+  transition: all 0.3s ease ;
+}
+
+.indicator.active{
+  background-color: var(--accent);
+  width: 80px;
+}
+
+.features{
+  padding: 80px 5%;
+background-color: var(--primary);
+color: var(--secondary);
+
+}
+
+.features-grid{
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 4rem;
+margin-top: 50px;
+
+}
+
+.feature-card{
+  text-align: center;
+  padding: 35px;
+  border: 1px solid rgb(255,255,255,0.224);
+  transition: all 0.4s ease;
+}
+
+.feature-card:hover{
+  border-color: var(--accent);
+  transform: translateY(-10px);
+  background-color: rgb(116,116,116,0.265);
+}
+
+.feature-icon{
+  font-size: 40px;
+margin-bottom: 20px;
+}
+
+.feature-card h3{
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.feature-card p{
+  color: rgb(255,255,255, 0.788);
+line-height: 1.5;
+}
+
+.section-title{
+font-family: "Playfair Display", serif;
+font-size: 50px;
+text-align: center;
+font-weight: 500px;
+
+}
+

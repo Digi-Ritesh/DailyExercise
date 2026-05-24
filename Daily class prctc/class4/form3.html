@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form 3</title>
+</head>
+<body>
+  <fieldset>
+    <h2 align="center">Registration Form</h2>
+    <br> 
+    <form action="server">
+      <label for="name"><b>First Name:</b></label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+      <input type="text" required id="name" placeholder="Enter First Name"> <br> <br>
+      <label for="nm"><b>Last Name:</b></label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+      <input type="text" required id="id" placeholder="Enter Last Name"> <br> <br>
+      <label for="eml"><b>Email:</b></label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+      <input type="email" required id="eml"> <br> <br>
+      <label for="pss"><b>Password:</b></label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+      <input type="text" required id="pss"> <br><br>
+      <label><b>Gender:</b></label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+      <label for="ml">Male</label>
+      <input type="radio" required id="ml" name="gender">
+      <label for="fm">Female</label>
+      <input type="radio" required id="fm" name="gender">
+      <label for="othr">Other</label>
+      <input type="radio" required id="othr" name="gender"> <br> <br>
+      <label for="age"><b>Age:</b></label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+     <input type="number" required id="age"> <br> <br>
+     <label><b>Preferences:</b></label>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+     <label for="ap">Acrylic Painting</label>
+     <input type="checkbox" required id="ap">
+     <label for="op">Oil Painting</label>
+     <input type="checkbox" required id="op">
+     <label for="wp">Water Color Painting</label>
+     <input type="checkbox" required id="wp"> <br><br>
+     <label  for="oc"><b>Occupation:</b></label>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+     <select id="oc">
+      <option selected>None</option>
+      <option>Student</option>
+      <option>Employee</option>
+      <option>Unemployed</option>
+     </select> <br><br>
+     <label for="bio"><b>Bio:</b></label>
+     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+     <textarea id="bio" placeholder="Share about yourself" rows="3" cols="20"></textarea>
+     <br><br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp
+     <button type="submit">Submit</button>
+     <input type="reset" value="Reset">
+    </form>
+  </fieldset>
+</body>
+</html>

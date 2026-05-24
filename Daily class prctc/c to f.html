@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <h1 id="result"></h1>
+  <label for="inp">Enter the value Farenheight:</label>
+  <input type="text" id="inp">
+  <button onclick="Calculate()">Calculate</button>
+
+  <script>
+// farenheight to celcius
+
+function calculate(){
+let f=Number(document.getElementById("inp").value)
+
+let celcius= f-32*5/9
+
+document.getElementById("result").innerHTML="celcius is" + celcius 
+}
+  </script>
+</body>
+</html>

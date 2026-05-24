@@ -1,0 +1,35 @@
+div{
+  height: 100px;
+  width: 100px;
+  background-color: yellow;
+  border: 2px solid black;
+  display: inline-block;
+  text-align: center;
+  font-weight: bold;
+}
+/* position */
+.static{
+  background-color: green;
+  position: static;
+  left: 2000px;
+  top: 2000px;
+}
+.relative{
+  background-color: red;
+  position: relative;
+  left: 200px;
+  top: 20px;
+}
+.absolute{
+  background-color: blue;
+  position: absolute;
+  left: 300px;
+  top: 50px;
+}
+.fixed{
+  background-color: pink;
+  position: fixed;
+  left: 200px;
+  top: 20px;
+
+}

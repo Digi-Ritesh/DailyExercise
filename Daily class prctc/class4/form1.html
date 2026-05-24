@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form 1</title>
+</head>
+<body>
+  <h2>Application Form</h2>
+  <form action="server">
+    <label for="FN"><b>First Name:</b></label>
+    <input type="text" required id="FN">
+    <label for="LN"><b>Last Name:</b></label>
+    <input type="text" required id="LN"> <br><br>
+    <label for="dob"><b>Date of Birth:</b></label>
+    <input type="date" required id="dob">
+    <label for="ag"><b>Age:</b></label>
+    <input type="number" required id="ag"> <br><br>
+    <label for="gndr"><b>Gender:</b></label>
+    <select id="gndr">
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+    <label for="eml"><b>Email Address:</b></label>
+    <input type="email" required id="eml" placeholder="Enter @email"> <br><br>
+    <label><b>Positions Available:</b></label>
+    <input type="radio" required id="jd" name="developer">
+    <label for="jd">Junior Developer</label>
+    <input type="radio" required id="md" name="developer">
+    <label for="md">Mid-level Developer</label>
+    <input type="radio" required id="sd" name="developer">
+    <label for="sd">Senior Developer</label> <br><br>
+    <label><b>Programming Languages:</b></label>
+    <input type="checkbox" required id="jv">
+    <label for="jv">Java</label>
+    <input type="checkbox" required id="js">
+    <label for="js">Javascript</label>
+    <input type="checkbox" required id="py">
+    <label for="py">Python</label> <br><br>
+    <label for="pswrd"> <b>Password:</b></label>
+    <input type="text" required id="pswrd">
+    <label for="cpswrd"><b>Confirm Password:</b></label>
+    <input type="text" required id="cpswrd"> <br><br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset"> <br><br>
+    <button type="submit">Login</button>
+    <hr>
+  </form>
+</body>
+</html>
